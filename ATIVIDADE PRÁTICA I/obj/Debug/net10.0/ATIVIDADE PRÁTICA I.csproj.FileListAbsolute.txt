@@ -1,0 +1,14 @@
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ATIVIDADE PRÁTICA I.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ATIVIDADE PRÁTICA I.AssemblyInfoInputs.cache
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ATIVIDADE PRÁTICA I.AssemblyInfo.cs
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ATIVIDADE PRÁTICA I.csproj.CoreCompileInputs.cache
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\bin\Debug\net10.0\ATIVIDADE PRÁTICA I.exe
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\bin\Debug\net10.0\ATIVIDADE PRÁTICA I.deps.json
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\bin\Debug\net10.0\ATIVIDADE PRÁTICA I.runtimeconfig.json
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\bin\Debug\net10.0\ATIVIDADE PRÁTICA I.dll
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\bin\Debug\net10.0\ATIVIDADE PRÁTICA I.pdb
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ATIVIDADE PRÁTICA I.dll
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\refint\ATIVIDADE PRÁTICA I.dll
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ATIVIDADE PRÁTICA I.pdb
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ATIVIDADE PRÁTICA I.genruntimeconfig.cache
+C:\Users\Daniel Franco\source\repos\ATIVIDADE PRÁTICA I\obj\Debug\net10.0\ref\ATIVIDADE PRÁTICA I.dll
